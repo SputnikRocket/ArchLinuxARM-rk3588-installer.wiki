@@ -6,3 +6,4 @@ This is where you will be able to find instructions on using the installer, boot
 * [Hardware]()
 * [Fixes]() 
 * [General]()
+* [FAQ]()
