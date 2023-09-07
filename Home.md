@@ -2,7 +2,7 @@
 
 This is where you will be able to find instructions on using the installer, booting your system, and a list of supported hardware, fixes, and general instructions. 
 
-* [Installation]()
+* [Installation](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer/wiki/Installation)
 * [Hardware]()
 * [Fixes]() 
 * [General]()
