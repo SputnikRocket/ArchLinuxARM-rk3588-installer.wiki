@@ -36,7 +36,35 @@ $ cd ArchLinuxARM-rk3588-installer
 ```bash
 DEVICETREE="$DTB_OPI5PLUS"
 ```
-to the value for your board. available options are contained in [devicetree config]()
+to the value for your board. available options are contained in [Devicetree Table](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer/wiki/Devicetree-Table)
+
+## Running the installer:
+1. Insert the NVME, EMMC, or USB drive you want to install Arch Linux to.
+2. Run ` sudo fdisk -l` to find which device you are going to install to. eg. /dev/sd*x*
+3. Run The Installer
+```bash
+$ sudo su  # switch to root user
+# chmod +x ./run.sh  # make installer script executable
+# ./run.sh <install device>  # <install device> being the disk you want to install to, found by fdisk
+```
+
+if all is successful, it will print `"success! you may now remove <install device>"`
+
+## Post Installation
+1. Power off your system
+2. Remove the SD card that holds the Ubuntu insallation
+3. Insert the SD card that holds the UEFI firmware.
+4. Boot up your system, wait for the loading bar to finish on the bottom
+5. A menu will come up, select the "Arch Linux ARM rk3588" entry if it isn't selected already and press enter.
+6. Volia! you should have a login shell now.
+
+## Login credentials:
+* root user: `root`
+* root password: `root`
+
+* default user: `alarm`
+* alarm password: `alarm`
+
 
 
 
