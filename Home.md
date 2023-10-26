@@ -5,5 +5,5 @@ This is where you will be able to find instructions on using the installer, boot
 * [Installation](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer/wiki/Installation)
 * ~~[Hardware]()~~
 * ~~[Fixes]()~~
-* ~~[General]()~~
+* [General](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer/wiki/General)
 * ~~[FAQ]()~~
