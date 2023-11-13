@@ -27,7 +27,7 @@ after you have accuired those items, here is what you need to do.
 * alarm password: `alarm`
 
 ### Some things to do before anything else:
-* initialize the pacman keyring with `pacman-key --init; pacman-key populate`
+* initialize the pacman keyring with `pacman-key --init; pacman-key --populate`
 * delete the "alarm" user, make a new user and reset the root password
 
 
