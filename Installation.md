@@ -17,7 +17,8 @@ after you have accuired those items, here is what you need to do.
 ## Booting your system
 1. Insert the SD card that holds the UEFI firmware. (if you flashed it to the SD card instead of SPI)
 2. Plug in the storage device that you flashed Arch Linux to.
-3. Boot up your system!
+3. Enable devicetree mode in UEFI(explanation needed)
+4. Boot up your system!
 
 ## Login credentials:
 * root user: `root`
