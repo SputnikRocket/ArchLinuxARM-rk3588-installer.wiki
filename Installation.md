@@ -9,7 +9,7 @@
 after you have accuired those items, here is what you need to do.
 
 ## Install
-1. Flash the edk2 UEFI firmware for your board from [here](https://github.com/edk2-porting/edk2-rk3588/releases) to an SD card or your board's SPI flash using your tool of choice.
+1. Flash the edk2 UEFI firmware for your board from [here](https://github.com/edk2-porting/edk2-rk3588/actions) to an SD card or your board's SPI flash using your tool of choice.
 2. Flash the correct Arch Linux image for your board from [here](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer/releases) to an EMMC, SSD, or USB drive using your tool of choice.
 
 ***IMPORTANT!!!*** do not flash arch linux to the same device you flashed the UEFI firmware to. otherwise it will not boot.
