@@ -14,7 +14,9 @@
 * open up chromium and check `chrome://gpu` for hardware decode
 * done
 
-## Enabling UEFI Secure Boot (only supported from v0.5.0 and later of [ArchLinuxARM-rk3588-installer](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer))
+## Enabling UEFI Secure Boot 
+
+(only supported from v0.5.0 and later of [ArchLinuxARM-rk3588-installer](https://github.com/SputnikRocket/ArchLinuxARM-rk3588-installer))
 1. install needed packages:
 ```bash
 # pacman -Sy
