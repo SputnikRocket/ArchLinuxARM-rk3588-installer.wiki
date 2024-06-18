@@ -1,6 +1,6 @@
 # General stuff
 
-## Installing hardware accelerated chromium (X11)
+## Installing hardware accelerated chromium
 * install 7Ji's repo to your system, as outlined [here](https://github.com/7Ji/archrepo).
 * install required packages with:
 ```bash
